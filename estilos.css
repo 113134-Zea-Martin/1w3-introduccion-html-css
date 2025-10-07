@@ -1,0 +1,40 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+p {
+    margin: 0 0 0 0;
+}
+
+.texto-destacado {
+    color: #0056b3;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+
+.PosicionDelDiv {
+    display: flex; /* Contenedor flex */
+    justify-content: center;  /* Centrar horizontalmente */
+    align-items: flex-start; /* Alinear al final verticalmente */
+    gap: 10px; /* Espacio entre los divs */
+    margin-top: 20px; /* Espacio superior */
+    flex-direction: column; /* Cambiado a columna/fila */
+}
+
+.tabla thead th {
+    background-color: #007bff; /* Color de fondo */
+    color: white;   /* Color del texto */
+    padding: 12px; /* Espaciado interno */
+    text-align: left; /* Alineación del texto */
+    border-bottom: 3px solid #0056b3; /* Borde inferior */
+}
+
+#inicio {
+    color: rgb(236, 36, 36); 
+}

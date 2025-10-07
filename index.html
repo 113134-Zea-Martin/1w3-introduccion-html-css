@@ -1,0 +1,176 @@
+<!-- Declaración del tipo de documento: Le indica al navegador que este es un documento HTML5. -->
+<!DOCTYPE html>
+
+<!-- Etiqueta raíz del documento: Define el inicio del documento HTML y especifica que el idioma principal es español ("es"). -->
+<html lang="es">
+
+<head>
+    <!-- Codificación de caracteres: Especifica que el documento usa codificación UTF-8, que soporta la mayoría de caracteres internacionales. -->
+    <meta charset="UTF-8">
+    <!-- Configuración de vista en dispositivos móviles: Hace que la página sea responsive, adaptándose al ancho del dispositivo. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Titulo de la página -->
+    <title>Mi Página Web - Ejemplo Completo</title>
+    <!-- Enlace al archivo CSS -->
+    <link rel="stylesheet" href="estilos.css">
+
+    <style>
+        .texto-destacado {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Titulo Principal</h1>
+        <p>Mi pagina web</p>
+    </header>
+
+    <!-- Navegación principal -->
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#sobre-mi">Sobre Mí</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#listas">Listas</a></li>
+            <li><a href="#tabla">Tabla</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección de inicio -->
+        <section id="inicio">
+            <h2>Bienvenido a mi página</h2>
+
+            <h5>Soy un subtítulo!</h5>
+            <p>Soy un párrafo</p>
+
+            <p class="texto-destacado">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Necessitatibus facere
+                nostrum dolores in quaerat
+                dolorum, assumenda quidem ullam, doloribus reiciendis aliquid quasi earum laudantium iste, nihil
+                corporis?
+                Placeat, esse tempore.</p>
+        </section>
+
+        <section id="sobre-mi">
+            <h2>Sobre Mí</h2>
+            <p>Parrafo de seccion sobre mi.</p>
+
+            <div class="PosicionDelDiv">
+                <div class="div1">Div 1</div>
+                <div class="div2">Div 2</div>
+                <div class="div3">Div 3</div>
+            </div>
+        </section>
+
+        <section id="galeria">
+            <h2>Galería de Imágenes</h2>
+
+            <!-- <figure>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzIjYdde838MKIOUDpEsHj0AmqcEcNk17TqA&s"
+                    alt="Imagen de ejemplo">
+                <figcaption> Imagen de ejemplo</figcaption>
+            </figure> -->
+
+            <figure>
+                <img src="/images.jpeg"
+                    alt="Imagen de Messi">
+                <figcaption> Imagen de Messi</figcaption>
+            </figure>
+
+
+            <div class="enlace">
+                <a href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzIjYdde838MKIOUDpEsHj0AmqcEcNk17TqA&s">Link
+                    a la
+                    imagen de Messi</a>
+            </div>
+        </section>
+
+        <section id="listas">
+            <h2>Listas</h2>
+
+            <div class="ListaOrdenada">
+                <h3>Lista Ordenada</h3>
+                <ol>
+                    <li>Paso 1</li>
+                    <li>Paso 2</li>
+                    <li>Paso 3</li>
+                </ol>
+            </div>
+
+            <div class="ListaDesordenada">
+                <h3>Lista Desordenada</h3>
+                <ul>
+                    <li>Elemento 1</li>
+                    <li>Elemento 2</li>
+                    <li>Elemento 3</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="tabla">
+            <h2>Tabla de Ejemplo</h2>
+
+            <div class="tabla">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nombre</th>
+                            <th>Apellido</th>
+                            <th>Edad</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Juan</td>
+                            <td>Pérez</td>
+                            <td>30</td>
+                        </tr>
+                        <tr>
+                            <td>María</td>
+                            <td>Gómez</td>
+                            <td>25</td>
+                        </tr>
+                        <tr>
+                            <td>Carlos</td>
+                            <td>Rodríguez</td>
+                            <td>28</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p>Parrafo de contacto</p>
+
+            <div>
+                <p class="texto-destacado" style="color: blue; font-weight: bold;">Este es un párrafo con estilos
+                    en línea.</p>
+            </div>
+        </section>
+
+        <div class="EspacioEnBlanco">
+            <br>
+            <br>
+            <br>
+        </div>
+
+        <div class="LineaHorizontal">
+            <hr>
+        </div>
+    </main>
+
+    <footer>
+        <p><a href="#inicio">Volver al inicio</a></p>
+    </footer>
+</body>
+
+</html>

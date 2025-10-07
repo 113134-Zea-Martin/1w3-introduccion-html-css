@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Turno</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+
+    <nav style="background-color: #89b8eb; padding: 15px; text-align: center; margin-bottom: 20px;">
+        <a href="index.html">Inicio</a>
+        <a href="doctores.html">Doctores</a>
+        <a href="turno.html">Turno</a>
+    </nav>
+
+    <main>
+        <div class="contenedor">
+            <h1>📝 Solicitud de Nuevo Turno</h1>
+            <p>Rellene los campos para solicitar un nuevo turno.</p>
+
+            <form action="https://google.com" method="POST">
+
+                <div class="grupo-control">
+                    <label for="paciente">Nombre Completo del Paciente:</label>
+                    <input type="text" id="paciente" name="paciente" placeholder="Ej: Juan Pérez" required>
+                </div>
+
+                <div class="grupo-control">
+                    <label for="estado">Estado del Turno:</label>
+                    <select id="estado" name="estado" required>
+                        <option value="" disabled selected>Seleccione un estado</option>
+                        <option value="Pendiente">Pendiente</option>
+                        <option value="Confirmado">Confirmado</option>
+                        <option value="Cancelado">Cancelado</option>
+                    </select>
+                </div>
+
+                <h2>Detalles de la Cita</h2>
+
+                <div class="grupo-control">
+                    <label for="matricula">Matrícula del Doctor (0 si es para asignar):</label>
+                    <input type="number" id="matricula" name="matricula" value="0" min="0" required>
+                </div>
+
+                <div class="grupo-control">
+                    <label for="motivo">Motivo de Consulta:</label>
+                    <textarea id="motivo" name="motivoConsulta" rows="3"
+                        placeholder="Descripción breve del motivo de la consulta." required></textarea>
+                </div>
+
+                <div class="grupo-control">
+                    <label for="fecha">Fecha de la Cita:</label>
+                    <input type="date" id="fecha" name="fecha" required>
+                </div>
+
+                <div class="grupo-control">
+                    <label for="hora">Hora de la Cita:</label>
+                    <input type="time" id="hora" name="hora" required>
+                </div>
+
+                <button type="submit">Solicitar Turno</button>
+                <button type="reset" style="background-color: #dc3545;">Restablecer</button>
+            </form>
+
+            <p style="margin-top: 30px;">
+                <a href="doctores.html">Volver al listado de Doctores</a>
+            </p>
+        </div>
+    </main>
+</body>
+
+</html>
